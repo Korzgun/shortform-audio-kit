@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shortform-audio-kit"
+version = "0.1.0"
+description = "Zero-dependency FFmpeg 3-layer broadcast audio mixer (VO + sidechain-ducked BGM + beat-synced SFX) for short-form vertical video"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+shortform-audio-kit = "shortform_audio_kit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["shortform_audio_kit*"]
