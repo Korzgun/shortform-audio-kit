@@ -1,5 +1,7 @@
 # shortform-audio-kit
 
+**[English](README.md) · [Türkçe](README.tr.md)**
+
 Zero-dependency Python + FFmpeg audio toolkit for vertical short-form video pipelines.
 
 ## Features
